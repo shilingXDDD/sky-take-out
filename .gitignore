@@ -1,0 +1,40 @@
+# IDE files
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Java build files
+target/
+*.class
+*.jar
+*.war
+
+# Node.js dependencies
+node_modules/
+
+# Nginx logs
+nginx-1.20.2/logs/
+nginx-1.20.2/temp/
+
+# Windows files
+Thumbs.db
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Log files
+logs/
+*.log
+
+# Test files
+*Test.java
+**/test/
+
+# Temporary files
+*.tmp
+*.temp
